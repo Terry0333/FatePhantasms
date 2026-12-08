@@ -1,11 +1,12 @@
 # FatePhantasms — 天地乖離·開闢之星 (Noble Phantasms in Fate)
 
-> **Latest Version**: 1.0.0-r398 (Minecraft **1.21.1 NeoForge** / Java 21)  
+> **Latest Version**: `1.0.0-r398` (Minecraft **1.21.1 NeoForge** / Java 21)  
 > **GitHub Releases**: https://github.com/Terry0333/FatePhantasms/releases  
 > **CurseForge**: https://www.curseforge.com/minecraft/mc-mods/fatephantasms  
 > **Showcase Videos**: https://www.youtube.com/@Jack01217/videos
 
 ---
+
 **Required Dependencies**
 - **Minecraft 1.21.1 (NeoForge / Java 21)**: **Photon**, **LDLib**, **KilaGraph**
 - **Minecraft 1.20.1 (Forge)**: **Photon**, **LDLib**
