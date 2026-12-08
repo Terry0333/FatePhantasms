@@ -17,9 +17,33 @@
 
 ## English
 
-### Gilgamesh's "The Star of Creation that Split Heaven and Earth" — Enuma Elish
-An attack that severs space using the Sword of Rupture, Ea.  
-By compressing and clashing wind pressure faults together, it generates a pseudo-fault in space-time that pulverizes all opposing entities.
+### About FatePhantasms
+**FatePhantasms** brings iconic Heroic Spirit armaments and Noble Phantasms from the *Fate* series into Minecraft with an anime-grade custom 3D GLSL VFX engine, multi-stage camera choreography, custom 3D models, authentic audio, and full **Vanilla & Iris Shader** compatibility.
+
+Whether you want full theatrical Noble Phantasm cutscenes or fast-paced **Free-Combat Mode (`Y` key)** where you stay completely mobile while casting, FatePhantasms lets you wield legendary armaments across survival progression, lore-faithful world rituals, boss trials, and endgame crafting.
+
+### Featured Heroic Spirits & Noble Phantasms
+- **Gilgamesh — King of Heroes**:
+  - **Key of the King's Law (`Bab-ilu`) & Sword of Rupture, Ea (*Enuma Elish*)**: Open the 3D crimson Gate of Babylon to draw Ea, command creative-style flight, sever space with 3D melee slashes, and unleash *The Star of Creation that Split Heaven and Earth*.
+  - **Gate of Babylon (`R`) & Enkidu (`Z`)**: Summon multi-tier liquid-gold portal barrages—including the colossal 1,600-portal **Sovereign Dominion** ultimate—and bind foes with the **Chains of Heaven** simply by carrying Ea or the Key in your inventory.
+- **Artoria Pendragon — King of Knights**:
+  - **Excalibur**: Unleash the Golden River of Light, sweeping canyon disintegration, crimson sky tracking trails, and the Celestial Cross finale.
+- **Richard I — Lionheart (*Fate/strange Fake*)**:
+  - **Excalibur of Forever Distant Victory**: Unlock via the *Records of King Arthur* to forge **any held item or weapon** into a blazing Lionheart Excalibur whose scale and power dynamically match the medium's strength.
+- **Gray & Goddess Rhongomyniad (*Case Files* / *Camelot*)**:
+  - **Mystic Code Add / Rhongomyniad**: Unseal Add from its cube form into the Grim Reaper Scythe (`H`) and release the 13-Restraint Anti-Fortress Holy Lance.
+  - **Lion King's Rhongomyniad (EX)**: Ascend Add in The End to wield the Goddess's levitating Holy Lance and summon a towering vertical EX judgment pillar from the heavens.
+- **Ishtar (*Babylonia*)**:
+  - **Maanna — *An Gal Ta Ki Gal Šè***: Soar 28 blocks into the sky atop Maanna, tear open a 570-block deep-space cosmic rift, compress Planet Venus, and fire a 3-ring railgun comet-spear directly at your crosshair target.
+- **Archer EMIYA (*Unlimited Blade Works*)**:
+  - **Trace On (`N`)**: Unlock through Rin's Red Jewel Pendant trial to project **Kanshou & Bakuya** (with **Overedge** & Reinforcement) and the **Black Bow**.
+  - **Rho Aias (`B` / `Shift+B`)**: Deploy the seven-petal conceptual shield to intercept melee, ranged, and multi-hit attacks.
+  - **Caladbolg II + Broken Phantasm (`K`)**: Loose a space-twisting spiral arrow that detonates in a Broken Phantasm nuclear dome.
+  - **Unlimited Blade Works (`U`)**: Chant and deploy the full Reality Marble—complete with the Hill of Swords, colossal horizon gears, dusk sky, and 28-blade **Sword Barrage**!
+- **Engine & Quality-of-Life Highlights**:
+  - **Anime VFX Engine (Iris Shader Compatible)**: Custom 1.21.1 GLSL scrolling plasma/dissolve shaders, selective HDR bloom, anamorphic flares, and impact frames with pixel-accurate terrain depth occlusion.
+  - **Cinematic Mode Toggle (`Y`)**: Switch anytime between full cinematic choreography and **Free-Combat Mode** (free movement & camera, upper-body casting animations blended with walking, and launched attacks locking cleanly at their fire coordinates).
+  - **Survival Progression & Server Control**: Full survival crafting recipes, world rituals, boss drops, vault loot, 14 advancements, and `/gamerule noblePhantasmTerrainDestruction false` to disable block destruction anytime.
 
 ---
 
@@ -133,8 +157,33 @@ Mod code entirely developed by antigravity
 
 **展示影片**：https://www.youtube.com/@Jack01217/videos
 
-### 金閃閃的天地乖離·開闢之星（Enuma·Elish）
-用乖離劍·Ea 來切斷空間，將經過凝縮而互相擠壓的風壓斷層，形成擬態的時空斷層的攻擊，粉碎一切敵對之物。
+### 關於本模組（FatePhantasms — 天地乖離·開闢之星）
+**FatePhantasms** 是一款將《Fate》系列各大英靈經典武裝與寶具以**動畫電影級 3D 特效**重現於 Minecraft 的動作／寶具模組。內建自訂 1.21.1 GLSL 流動電漿與溶解著色器、HDR 選擇性泛光、橫向變形光斑、黑白衝擊幀與多段運鏡，**同時完整相容原版渲染與 Iris 光影**。
+
+本模組支援隨時切換**電影過場動畫模式**與**自由戰鬥模式（`Y` 鍵）**，並為所有神器設計了符合原作設定的生存獲取方式、世界儀式、Boss 試煉、終局合成表與 14 項進度，讓你在生存與創造模式都能盡情解放真名！
+
+### 收錄英靈武裝與寶具總覽
+- **吉爾伽美什（英雄王）**：
+  - **王律之鍵（Bab-ilu）＆ 乖離劍·Ea（天地乖離·開闢之星）**：開啟 3D 赤紅格柵寶庫拔出乖離劍，享有自由飛行、空間斷裂近戰斬擊與撕裂大地的對界寶具《Enuma Elish》。
+  - **王之財寶（`R`）＆ 天之鎖（`Z`）**：只要背包攜帶王律之鍵或乖離劍即可施放多檔位液態黃金門扉齊射（含 1,600 門**萬寶全開**大招檔位）與絕對拘束的天之鎖。
+- **阿爾托莉雅·潘德拉貢（騎士王）**：
+  - **誓約勝利之劍（Excalibur）**：解放黃金光之洪流、貫穿峽谷與天頂星光十字終幕。
+- **理查一世（獅心王《Fate/strange Fake》）**：
+  - **永恆遙遠的勝利之劍**：透過《亞瑟王傳說的記載》解鎖後，可將**任意手持物品或武器**化為獅心王光劍斬出，威力與特效規模依媒介強度動態變化。
+- **格蕾 ＆ 獅子王（《事件簿》／《神聖圓桌領域卡美洛》）**：
+  - **魔術禮裝「亞德」／聖槍·倫戈米尼亞德**：按 `H` 解放第一階段「死神之鐮」，並釋放十三道拘束解除的對城聖槍。
+  - **獅子王聖槍（EX）**：於終界昇華亞德後獲得，神靈懸浮詠唱、三層花瓣裝甲綻放並自蒼穹降下直貫地心的終焉之塔。
+- **伊絲塔（《絕對魔獸戰線巴比倫尼亞》）**：
+  - **天舟瑪安娜 — 震撼山脈的明星之薪**：乘上瑪安娜升空 28 格、於天際撕開 570 格深空星門壓縮金星，透過三道軌道加速環「指哪射哪」轟炸目標。
+- **英靈衛宮（EMIYA《無限劍製》）**：
+  - **投影魔術 Trace On（`N`）**：通過遠坂凜吊墜試煉後解鎖，可隨時投影**干將·莫邪**（支援巨劍化 Overedge 與魔術強化）及**黑弓**。
+  - **熾天覆七重圓環（`B`／`Shift+B`）**：展開七層概念花瓣盾牌抵擋近戰、遠程與多段攻擊。
+  - **偽·螺旋劍＋幻想崩壞（`K`）**：射出扭曲空間的螺旋箭矢並引發幻想崩壞核爆穹頂。
+  - **固有結界·無限劍製（`U`）**：詠唱展開劍丘固有結界（巨大齒輪、黃昏紅穹與插滿大地的萬劍），結界內再按 `U` 發動 28 劍**萬劍齊射**！
+- **視覺引擎與便利功能**：
+  - **動畫級自訂 GLSL 特效引擎（相容 Iris 光影）**：精準世界深度遮擋、零光影黑屏、支援原版與光影雙環境。
+  - **一鍵切換動畫開關（`Y`）**：關閉動畫後不鎖鏡頭與移動、保留施法動作融合步行，寶具射出後特效與破壞即原地鎖定，瑪安娜仍可先升空瞄準。
+  - **地形破壞遊戲規則**：輸入 `/gamerule noblePhantasmTerrainDestruction false` 即可隨時關閉所有寶具的地形破壞，同時完整保留傷害與特效。
 
 ---
 
