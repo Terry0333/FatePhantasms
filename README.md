@@ -1,11 +1,4 @@
-# FatePhantasms — 天地乖離·開闢之星 (Noble Phantasms in Fate)
-
-> **Latest Version**: `1.0.0-r398` (Minecraft **1.21.1 NeoForge** / Java 21)  
-> **GitHub Releases**: https://github.com/Terry0333/FatePhantasms/releases  
-> **CurseForge**: https://www.curseforge.com/minecraft/mc-mods/fatephantasms  
-> **Showcase Videos**: https://www.youtube.com/@Jack01217/videos
-
----
+# FatePhantasms — Noble Phantasms in Fate
 
 **Required Dependencies**
 - **Minecraft 1.21.1 (NeoForge / Java 21)**: **Photon**, **LDLib**, **KilaGraph**
@@ -25,7 +18,10 @@ Whether you want full theatrical Noble Phantasm cutscenes or fast-paced **Free-C
 ### Featured Heroic Spirits & Noble Phantasms
 - **Gilgamesh — King of Heroes**:
   - **Key of the King's Law (`Bab-ilu`) & Sword of Rupture, Ea (*Enuma Elish*)**: Open the 3D crimson Gate of Babylon to draw Ea, command creative-style flight, sever space with 3D melee slashes, and unleash *The Star of Creation that Split Heaven and Earth*.
-  - **Gate of Babylon (`R`) & Enkidu (`Z`)**: Summon multi-tier liquid-gold portal barrages—including the colossal 1,600-portal **Sovereign Dominion** ultimate—and bind foes with the **Chains of Heaven** simply by carrying Ea or the Key in your inventory.
+  - **Gate of Babylon (`R`), Enkidu (`Z`) & Treasury Storage Portal (`O`)**: Summon multi-tier liquid-gold portal barrages—including the colossal 1,600-portal **Sovereign Dominion** ultimate—bind foes with the **Chains of Heaven**, and press **`O`** anytime to open a personal **107,892-slot dual-section Treasury Vault** with cross-page search and one-click Smart Auto-Deposit & Sort.
+  - **Sword of the End: Enki (*Fate/Prototype*, Rank EX)**: Automatically dual-wield forged golden twin swords with golden crescent torrent slashes; Right-Click to interlock the hilts into a giant reflex longbow, call down the Orbital Star of Destruction, tear Crimson Sky Circuits across the heavens, and unleash the persistent **Surge of Utnapishtim** Great Deluge!
+- **Karna — Hero of Charity (*Fate/Apocrypha*)**:
+  - **Kavacha and Kundala (Rank A) & Vasavi Shakti (Rank EX, `[J]`)**: Wear sculpted 3D golden sun-armor granting **90% absolute damage reduction** and full elemental immunities (fire, lava, lightning, fall, wither, poison). Press **`J`** to shed the golden armor and unleash the single-target Anti-Divine Spear *Vasavi Shakti*—carving a 92-block molten caldera, firing a GPU world-space plasma beam with 3D Mach shockwave rings, 7 golden cross-beams, ufotable Impact Frames, and a 145m supernova solar pillar (enters a 4-minute armor regeneration cooldown in Survival Mode; waived in Creative Mode).
 - **Artoria Pendragon — King of Knights**:
   - **Excalibur**: Unleash the Golden River of Light, sweeping canyon disintegration, crimson sky tracking trails, and the Celestial Cross finale.
 - **Richard I — Lionheart (*Fate/strange Fake*)**:
@@ -42,8 +38,8 @@ Whether you want full theatrical Noble Phantasm cutscenes or fast-paced **Free-C
   - **Unlimited Blade Works (`U`)**: Chant and deploy the full Reality Marble—complete with the Hill of Swords, colossal horizon gears, dusk sky, and 28-blade **Sword Barrage**!
 - **Engine & Quality-of-Life Highlights**:
   - **Anime VFX Engine (Iris Shader Compatible)**: Custom 1.21.1 GLSL scrolling plasma/dissolve shaders, selective HDR bloom, anamorphic flares, and impact frames with pixel-accurate terrain depth occlusion.
-  - **Cinematic Mode Toggle (`Y`)**: Switch anytime between full cinematic choreography and **Free-Combat Mode** (free movement & camera, upper-body casting animations blended with walking, and launched attacks locking cleanly at their fire coordinates).
-  - **Survival Progression & Server Control**: Full survival crafting recipes, world rituals, boss drops, vault loot, 14 advancements, and `/gamerule noblePhantasmTerrainDestruction false` to disable block destruction anytime.
+  - **Cinematic Mode Toggle (`Y`)**: Switch anytime between full cinematic choreography and **Free-Combat Mode** (free movement & camera, upper-body casting animations blended with walking, full nearby mob & projectile time-freeze across all 11 Noble Phantasms, and launched attacks locking cleanly at their fire coordinates).
+  - **Survival Progression, Mod ID & Server Control**: Full survival crafting recipes, world rituals, boss drops, vault loot, 16 advancements, unified Mod ID `fate_phantasms` (with automatic legacy `mod_47ef859b` save migration), and `/gamerule noblePhantasmTerrainDestruction false` to disable block destruction anytime.
 
 ---
 
@@ -128,14 +124,36 @@ Whether you want full theatrical Noble Phantasm cutscenes or fast-paced **Free-C
   3. **Catalyst Resonance**: **HP ≤ 50%**, OR **Nighttime / Thunderstorm**, OR inside **The Nether / The End**.
 - **Kanshou & Bakuya (`kanshou_bakuya`) & Black Bow (`emiya_black_bow`)**: Projected anytime via **`N`** (`Trace On`) after unlocking EMIYA (**`Shift + N`** toggles Overedge / Reinforcement).
 
+#### 9. Sword of the End: Enki (`enki_sword`)
+- **World Ritual — Primordial Deluge Ritual**:
+  1. Submerge a **Sea Lantern** in water or place it under **rain**.
+  2. Hold an **Enchanted Trident** in your main hand, and carry **2× Heart of the Sea + 2× Nether Star + 2× Gold Block** in your inventory.
+  3. **Sneak + Right-Click the Sea Lantern** to awaken **Sword of the End: Enki**.
+- **Crafting Recipe**:
+  - Row 1: `Heart of the Sea` | `Nether Star` | `Heart of the Sea`
+  - Row 2: `Gold Block` | `Trident` | `Gold Block`
+  - Row 3: `Netherite Block` | `Conduit` | `Netherite Block`
+
+#### 10. Kavacha and Kundala / Vasavi Shakti (`kavacha_and_kundala`)
+- **World Ritual — Surya Solar Altar Ritual**:
+  1. Place a **Magma Block** in the **Overworld under open sky during clear daytime**.
+  2. Hold an **Enchanted Netherite Chestplate** in your main hand, and carry **2× Nether Star + 4× Gold Block + 4× Blaze Rod** in your inventory.
+  3. **Sneak + Right-Click the Magma Block** to receive **Kavacha and Kundala** (wear in chestplate slot; press **`J`** to shed armor and unleash **Vasavi Shakti**).
+- **Crafting Recipe**:
+  - Row 1: `Gold Block` | `Nether Star` | `Gold Block`
+  - Row 2: `Blaze Rod` | `Netherite Chestplate` | `Blaze Rod`
+  - Row 3: `Gold Block` | `Magma Block` | `Gold Block`
+
 ---
 
 ### Default Keybinds & GameRule
-- **`Y`**: Toggle Cinematic Mode ON / OFF (Free-Combat Mode keeps free movement & camera while locking fired VFX/destruction at launch)
+- **`Y`**: Toggle Cinematic Mode ON / OFF (Free-Combat Mode keeps free movement & camera while freezing nearby mobs and locking fired VFX/destruction at launch)
 - **`Backspace`**: Cancel active Noble Phantasm animation
 - **`G`**: Recall Ea back into Key of the King's Law
 - **`R`** / **`C`** / **`X`**: Gate of Babylon open & fire / Volley tier up & down (includes Sovereign Dominion tier)
+- **`O`**: Gate of Babylon Treasury Storage Portal (Open / Close 107,892-slot vault after obtaining Key of the King's Law)
 - **`Z`**: Enkidu (Chains of Heaven)
+- **`J`**: Karna — Shed Kavacha & Kundala to unleash **Vasavi Shakti**
 - **`V`**: Toggle Excalibur of Forever Distant Victory
 - **`H`**: Toggle Mystic Code Add Stage 1 (Cube ↔ Scythe)
 - **`N`** / **`Shift + N`**: EMIYA Trace On (cycle Kanshou & Bakuya / Black Bow / Dismiss) / Overedge & Reinforcement
@@ -157,15 +175,18 @@ Mod code entirely developed by antigravity
 
 **展示影片**：https://www.youtube.com/@Jack01217/videos
 
-### 關於本模組（FatePhantasms — 天地乖離·開闢之星）
+### 關於本模組（FatePhantasms）
 **FatePhantasms** 是一款將《Fate》系列各大英靈經典武裝與寶具以**動畫電影級 3D 特效**重現於 Minecraft 的動作／寶具模組。內建自訂 1.21.1 GLSL 流動電漿與溶解著色器、HDR 選擇性泛光、橫向變形光斑、黑白衝擊幀與多段運鏡，**同時完整相容原版渲染與 Iris 光影**。
 
-本模組支援隨時切換**電影過場動畫模式**與**自由戰鬥模式（`Y` 鍵）**，並為所有神器設計了符合原作設定的生存獲取方式、世界儀式、Boss 試煉、終局合成表與 14 項進度，讓你在生存與創造模式都能盡情解放真名！
+本模組支援隨時切換**電影過場動畫模式**與**自由戰鬥模式（`Y` 鍵，雙模式皆支援時間暫停）**，並為全部 11 大神器設計了符合原作設定的生存獲取方式、世界儀式、Boss 試煉、終局合成表與 16 項進度；Mod ID 統一為 `fate_phantasms`（內建舊存檔無縫自動遷移），讓你在生存與創造模式都能盡情解放真名！
 
 ### 收錄英靈武裝與寶具總覽
 - **吉爾伽美什（英雄王）**：
   - **王律之鍵（Bab-ilu）＆ 乖離劍·Ea（天地乖離·開闢之星）**：開啟 3D 赤紅格柵寶庫拔出乖離劍，享有自由飛行、空間斷裂近戰斬擊與撕裂大地的對界寶具《Enuma Elish》。
-  - **王之財寶（`R`）＆ 天之鎖（`Z`）**：只要背包攜帶王律之鍵或乖離劍即可施放多檔位液態黃金門扉齊射（含 1,600 門**萬寶全開**大招檔位）與絕對拘束的天之鎖。
+  - **王之財寶（`R`）、天之鎖（`Z`）＆ 萬象寶庫收納門（`O`）**：只要背包攜帶王律之鍵或乖離劍即可施放多檔位液態黃金門扉齊射（含 1,600 門**萬寶全開**大招檔位）與天之鎖，取得過王律之鍵後更能隨時按 **`O`** 展開 **107,892 格雙分區隨身萬象寶庫**（支援跨頁搜尋、一鍵分類存與整理）。
+  - **終末劍·恩奇（《Fate/Prototype》，等級 EX）**：自動雙持黃金雙劍附三連黃金洪流劍氣；右鍵雙劍合體成巨型長弓、喚來軌道滅世之星、緋紅天幕迴路與真實淹沒大地的**烏特納匹什提姆大洪水**！
+- **迦爾納（施捨的英雄《Fate/Apocrypha》）**：
+  - **日輪啊，化作甲冑（等級 A）＆ 日輪啊，順從死亡（等級 EX，`[J]`）**：3D 太陽神黃金鎧甲常駐 **90% 絕對減傷**與全元素／雷火／凋零免疫；穿戴時按 **`J`** 依原作設定剝離獻祭鎧甲，召喚 7.3m 熔岩神槍並以單體必滅對神光束、3D 馬赫震波環、七道黃金交叉光束與 145m 超新星太陽柱蒸發目標（解放後生存模式進入 4 分鐘再生冷卻，創造模式免除冷卻）。
 - **阿爾托莉雅·潘德拉貢（騎士王）**：
   - **誓約勝利之劍（Excalibur）**：解放黃金光之洪流、貫穿峽谷與天頂星光十字終幕。
 - **理查一世（獅心王《Fate/strange Fake》）**：
@@ -268,14 +289,36 @@ Mod code entirely developed by antigravity
   3. **觸媒共鳴**：血量 **≤ 50%**，**或**處於**夜晚／雷雨天**，**或**身處**地獄／終界**。
 - **干將·莫邪（`kanshou_bakuya`）與黑弓（`emiya_black_bow`）**：解鎖英靈衛宮後按 **`N`** 隨時投影切換（**`Shift + N`** 切換巨劍化 Overedge／強化魔術）。
 
+#### 9. 終末劍·恩奇（`enki_sword`）
+- **世界儀式 — 太古洪流儀式**：
+  1. 將**海燈籠（Sea Lantern）**置於水中或處於**雨天**。
+  2. 主手持**任意附魔三叉戟**，背包攜帶 **海洋之心 ×2 ＋ 下界之星 ×2 ＋ 金塊 ×2**。
+  3. **潛行（Shift）＋右鍵海燈籠**，即可喚醒**終末劍·恩奇**。
+- **工作台合成**：
+  - 上排：`海洋之心` ｜ `下界之星` ｜ `海洋之心`
+  - 中排：`金塊` ｜ `三叉戟` ｜ `金塊`
+  - 下排：`獄髓方塊` ｜ `海靈核心` ｜ `獄髓方塊`
+
+#### 10. 日輪啊，化作甲冑 ／ 日輪啊，順從死亡（`kavacha_and_kundala`）
+- **世界儀式 — 太陽神蘇利耶受鎧儀式**：
+  1. 於**主世界晴朗白晝露天陽光下**放置一塊**岩漿塊（Magma Block）**。
+  2. 主手持**任意附魔獄髓胸甲**，背包攜帶 **下界之星 ×2 ＋ 金塊 ×4 ＋ 烈焰桿 ×4**。
+  3. **潛行（Shift）＋右鍵岩漿塊**，即可受賜**《日輪啊，化作甲冑》**（穿戴於胸甲格；按 **`J`** 剝離甲冑解放**《日輪啊，順從死亡》**）。
+- **工作台合成**：
+  - 上排：`金塊` ｜ `下界之星` ｜ `金塊`
+  - 中排：`烈焰桿` ｜ `獄髓胸甲` ｜ `烈焰桿`
+  - 下排：`金塊` ｜ `岩漿塊` ｜ `金塊`
+
 ---
 
 ### 預設按鍵與遊戲規則
-- **`Y`**：開關寶具動畫演出（關閉動畫時不鎖鏡頭與移動、保留放招動作，寶具射出後特效與破壞鎖定於發射點，瑪安娜仍先升空 28 格）
+- **`Y`**：開關寶具動畫演出（關閉動畫時不鎖鏡頭與移動、周圍生物仍全程時間暫停，寶具射出後特效與破壞鎖定於發射點，瑪安娜仍先升空 28 格）
 - **`Backspace`**：中途取消正在施放的寶具動畫
 - **`G`**：將乖離劍收回成王律之鍵
 - **`R`** ／ **`C`** ／ **`X`**：王之財寶開門＆齊射 ／ 切換檔位大小（含萬寶全開大招檔位）
+- **`O`**：王之財寶・萬象寶庫收納門（獲得過王律之鍵後永久解鎖，展開／收起 107,892 格雙分區寶庫）
 - **`Z`**：施放天之鎖（Enkidu）
+- **`J`**：迦爾納 — 剝離日輪甲冑解放**《日輪啊，順從死亡》**
 - **`V`**：開關「永恆遙遠的勝利之劍」
 - **`H`**：切換亞德第一階段（方塊 ↔ 死神之鐮）
 - **`N`** ／ **`Shift + N`**：英靈衛宮投影武裝（干將·莫邪／黑弓／解除）／ 巨劍化 Overedge 與魔術強化
