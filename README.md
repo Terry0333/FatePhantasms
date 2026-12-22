@@ -11,20 +11,21 @@
 ## English
 
 ### About FatePhantasms
-**FatePhantasms** brings **10 playable Heroic Spirit Origins & Divinities**, **12 iconic Noble Phantasms**, and a **Unified 3-Key Skill Wheel** from the *Fate* series into Minecraft with an anime-grade custom 3D GLSL VFX engine, multi-stage camera choreography, sculpted 3D forged weapon models, 18 custom natural aftermath terrain blocks, authentic audio, full **English / Traditional Chinese / Simplified Chinese** localization, and 100% **Vanilla & Iris Shader** compatibility.
+**FatePhantasms** brings **11 playable Heroic Spirit Origins & Divinities**, **13 iconic Noble Phantasms**, and a **Unified 3-Key Skill Wheel** from the *Fate* series into Minecraft with an anime-grade custom 3D GLSL VFX engine, multi-stage camera choreography, sculpted 3D forged weapon models, 18 custom natural aftermath terrain blocks, authentic audio, full **English / Traditional Chinese / Simplified Chinese** localization, and 100% **Vanilla & Iris Shader** compatibility.
 
 Whether you want full theatrical Noble Phantasm cutscenes or fast-paced **Free-Combat Mode (`Y` key)** where you stay completely mobile while freezing nearby foes, FatePhantasms lets you bind your favorite Heroic Spirit or Divinity for canonical stats, passives, and personal skills, craft and freely wield every legendary armament across survival progression, and customize damage live via the **Damage Balance Config Panel (`Shift + Y` / `/fate damage`)**.
 
-### Three-Tier Spirit Origin System & Unified Skill Wheel
-- **10 Craftable Spirit Origins / Simulated Origins / Divinities + Holy Grail**:
+### Four-Tier Spirit Origin System & Unified Skill Wheel
+- **11 Craftable Spirit Origins / Alter Origin / Simulated Origin / Divinities + Holy Grail & Grail Mud**:
   - **Gold Frame — Servant Spirit Origins (7)**: Ishtar (*Babylonia* Archer), Gilgamesh (*FSN/Zero* Archer), Gilgamesh [Prototype] (*Fate/Prototype* Archer), Karna (*Apocrypha/CCC* Lancer), Artoria Pendragon (*FSN* Saber), Richard I (*Fate/strange Fake* Saber), and **Emiya Shirou** (*FSN* Archer).
+  - **Dark-Gold / Crimson-Black Frame — Alter Spirit Origin (1)**: **Artoria Pendragon [Alter]** (*Heaven's Feel* / FGO blackened Saber tyrant — craft directly or corrupt original Artoria via **Holy Grail Mud**).
   - **Silver-Blue Frame — Simulated Spirit Origin (1)**: Gray (*Case Files* living human mage).
   - **Prismatic Frame — Divinities (2)**: Goddess Rhongomyniad / Lion King (*Camelot* Living Divinity) and Arjuna [Alter] (*Indian Lostbelt* Berserker Divinity).
-  - **Holy Grail (`holy_grail`)**: Right-Click anytime to cleanly unbind & reset your active Spirit Origin / Divinity.
+  - **Holy Grail (`holy_grail`) & Holy Grail Mud (`grail_mud`)**: Right-Click Holy Grail anytime to cleanly reset your bound Origin; Right-Click Holy Grail Mud while bound to original Artoria to forcibly corrupt her into **Artoria [Alter]** and blacken *Excalibur* into *Excalibur Morgan*!
 - **Canonical Stats, Passives & Zero Lockout**: Binding grants your character's signature Noble Phantasm(s) and unlocks lore-accurate Max HP, Armor, Toughness, speed, and combat passives (`/fate origin` to inspect anytime) — while **every Noble Phantasm remains freely craftable and usable regardless of bound Origin**!
 - **Unified 3-Key Skill Wheel (`C` Cycle / `Z` Cast / `R` Mode) & Compact HUD**: Cleanly switch and cast personal skills, sub-Noble Phantasms, and dynamic *Gate of Babylon* / *Enkidu* (automatically unlocked while carrying *Ea* or *Key of the King's Law*) from one sleek bottom-left HUD.
 
-### Featured Heroic Spirits, Personal Skills & 12 Noble Phantasms
+### Featured Heroic Spirits, Personal Skills & 13 Noble Phantasms
 - **Gilgamesh — King of Heroes**:
   - **Key of the King's Law (`Bab-ilu`) & Sword of Rupture, Ea (*Enuma Elish*)**: Open the 3D crimson Gate of Babylon to draw Ea, command creative-style flight, sever space with 3D melee slashes, and unleash *The Star of Creation that Split Heaven and Earth* with full volumetric condensed wind-pressure pseudo-spacetime faults and delicate *Babylonia*-accurate silk filaments.
   - **Gate of Babylon (`Z` Open/Fire, `R` Scale), Sovereign Vault (`Shift + R`) & Enkidu (`Z`)**: Summon multi-tier liquid-gold portal barrages—including the colossal 1,600-portal **Sovereign Dominion** ultimate—bind foes with the **Chains of Heaven**, and press **`Shift + R`** anytime to open a personal **107,892-slot dual-section Treasury Vault** with cross-page search and one-click Smart Auto-Deposit & Sort.
@@ -36,6 +37,9 @@ Whether you want full theatrical Noble Phantasm cutscenes or fast-paced **Free-C
   - **Invisible Air (Skill Wheel)**: Press **`R`** to veil any held sword in Fresnel glass-rim refraction & swirling cyan wind (`+1.5` Reach, `+15%` Attack Speed); **`Z`** unleashes **Strike Air** (supersonic gale blast, 2-tick B&W flash, projectile reflection); **`Shift + Z`** performs a mid-air **Wind Jet Dash**.
   - **Mana Burst (Skill Wheel)**: Press **`Z`** for a golden-white dragon-core burst granting 9s of speed, jump, and melee power wrapped in crackling golden arcs, turning every sword swing into a flying **3D Crescent Mana Sword Wave**!
   - **Instinct (Skill Wheel)**: Press **`Z`** to enter a 2.0s precognitive parry stance (FOV zoom + golden-white cross-star glint); taking any melee hit or projectile nullifies the damage with a **2-tick B&W Impact Frame + Hitstop**, flash-stepping beside attackers within 12 blocks (with golden afterimages) for a devastating 3D golden counter-slash or deflecting distant projectiles straight back!
+- **Artoria Pendragon [Alter] — Tyrant King of Blackened Aurora (*Heaven's Feel*)**:
+  - **Excalibur Morgan (Rank A++)**: Wield the 3D sculpted obsidian-and-blood-crimson 4-ring sword with 3-hit tyrant melee cleaves; Right-Click to unleash the full `41.40s` *Heaven's Feel II* liberation featuring sword-rooted crimson-black sky pillars, a slender 4-tier sweeping cutting beam (**Red → Violet → Indigo → Ink-Black**), translucent Violet-Crimson Energy Dome, and sustained sky-piercing Violet-White Pillar finale!
+  - **Vortigern — Hammer of the Vile King (Skill Wheel, Hold Excalibur Morgan)**: Press **`Z`** for a `0.35s` Super-Armor windup (knockback immune + forward step + inward black-red suction), then cleave forward with a colossal jagged 3D crimson-black crescent wave (`15.5`-block reach) that triggers a **2-tick Crimson-Black Impact Frame + Hitstop**, shatters all hostile projectiles in its path, and scorches glowing-red cooling fissures across the ground!
 - **Arjuna [Alter] — God Arjuna (*Fate/Grand Order*, Rank EX)**:
   - **Mahāpralaya — *The Revolving Sword that Arbitrates the Great Dissolution***: Wield a slender two-handed long-hafted divine sword featuring a double-layer openwork cold-gold stepped wing-blade, interlaced Chakra guard with **3 rotating ice-blue miniature-star cores**, and cosmic 3-hit melee slashes. Release its True Name (`18.45s`) to launch into outer space before a full 3D **Planet Earth**, expand the sword to 164 blocks, chop Earth cleanly in half, engulf space in the pure-white **Light of Mahāpralaya**, and carve an **endless 2,048-block bedrock-cleaving chasm** straight into open void!
 - **Karna — Hero of Charity (*Fate/Apocrypha*)**:
@@ -63,6 +67,8 @@ Whether you want full theatrical Noble Phantasm cutscenes or fast-paced **Free-C
 #### Spirit Origins, Simulated Origin, Divinities & Holy Grail
 Craft any binding item on a Crafting Table and **Right-Click** to bind (grants signature Noble Phantasm(s) & canonical passives); craft the **Holy Grail** and **Right-Click** to reset anytime:
 - **Holy Grail (`holy_grail`)**: `Gold Block / Nether Star / Gold Block` | `Amethyst Block / Totem of Undying / Amethyst Block` | `Gold Block / Netherite Ingot / Gold Block`
+- **Holy Grail Mud (`grail_mud`)**: `Crying Obsidian / Obsidian / Crying Obsidian` | `Redstone Block / Nether Star / Redstone Block` | `Echo Shard / Crying Obsidian / Echo Shard`
+- **Spirit Origin: Artoria [Alter]**: `Crying Obsidian / Nether Star / Crying Obsidian` | `Redstone Block / Netherite Sword / Redstone Block` | `Netherite Ingot / Gold Block / Netherite Ingot`
 - **Spirit Origin: Artoria**: `Gold Block / Nether Star / Gold Block` | `Lapis Block / Diamond Sword / Lapis Block` | `Gold Block / Netherite Ingot / Gold Block`
 - **Spirit Origin: Gilgamesh**: `Gold Block / Nether Star / Gold Block` | `Gilded Blackstone / Redstone Block / Gilded Blackstone` | `Gold Block / Netherite Ingot / Gold Block`
 - **Spirit Origin: Gilgamesh [Prototype]**: `Gold Block / Nether Star / Gold Block` | `Prismarine Crystals / Heart of the Sea / Prismarine Crystals` | `Gold Block / Sea Lantern / Gold Block`
@@ -79,6 +85,7 @@ Craft any binding item on a Crafting Table and **Right-Click** to bind (grants s
    - Singleplayer: `Gold Block / Dragon Egg / Gold Block` | `Nether Star / Enchanted Golden Apple / Nether Star` | `Netherite Block / Beacon / Netherite Block`
    - Multiplayer Renewable: Replace `Gold Block / Dragon Egg / Gold Block` with `Dragon Head / Heavy Core / Dragon Head`.
 2. **Excalibur (`excalibur`)**: `Gold Block / Beacon / Gold Block` | `Dragon's Breath / Netherite Sword / Dragon's Breath` | `Nether Star / Conduit / Nether Star`
+   - **Excalibur Morgan (`excalibur_morgan`)**: `Crying Obsidian / Beacon / Crying Obsidian` | `Dragon's Breath / Netherite Sword / Dragon's Breath` | `Nether Star / Netherite Ingot / Nether Star` (or corrupt *Excalibur* via *Holy Grail Mud*).
 3. **Records of King Arthur (`records_of_king_arthur` → Remote Victory)**: Found in vanilla chests (`10%` base chance); Hold Right-Click for 2s with ≥30 XP levels to unlock.
 4. **Mystic Code Add / Rhongomyniad (`rhongomyniad`)**: Drops from the **Warden** (`25%` base, `+5%` per Looting level) OR craft: `Sculk Catalyst / Wither Skeleton Skull / Sculk Catalyst` | `Iron Bars / Beacon / Iron Bars` | `Netherite Ingot / Soul Lantern / Netherite Ingot`
 5. **Lion King's Rhongomyniad (`lion_king_rhongomyniad`)**: `End Crystal / Dragon Head / End Crystal` | `Beacon / Add (Rhongomyniad) / Beacon` | `Netherite Block / End Rod / Netherite Block`
@@ -112,20 +119,21 @@ Mod code entirely developed by antigravity
 **展示影片**：https://www.youtube.com/@Jack01217/videos
 
 ### 關於本模組（FatePhantasms）
-**FatePhantasms** 是一款將《Fate》系列 **10 位英靈靈基／神格**、**12 大經典寶具**與**統一 3 鍵技能輪盤**以**動畫電影級 3D 特效**重現於 Minecraft 的動作／寶具模組。內建自訂 1.21.1 GLSL 流動電漿與溶解著色器、HDR 選擇性泛光、橫向變形光斑、黑白衝擊幀、命中頓幀、18 種原版融合級自然破壞地貌方塊與多段運鏡，**完整支援英文／繁體中文／簡體中文三語**並**100% 相容原版渲染與 Iris 光影**。
+**FatePhantasms** 是一款將《Fate》系列 **11 位英靈靈基／黑化靈基／神格**、**13 大經典寶具**與**統一 3 鍵技能輪盤**以**動畫電影級 3D 特效**重現於 Minecraft 的動作／寶具模組。內建自訂 1.21.1 GLSL 流動電漿與溶解著色器、HDR 選擇性泛光、橫向變形光斑、黑白衝擊幀、命中頓幀、18 種原版融合級自然破壞地貌方塊與多段運鏡，**完整支援英文／繁體中文／簡體中文三語**並**100% 相容原版渲染與 Iris 光影**。
 
 本模組支援隨時切換**電影過場動畫模式**與**自由戰鬥模式（`Y` 鍵，雙模式皆全程暫停周圍生物與投射物）**，內建遊戲內**傷害平衡調節面板（`Shift + Y` 或 `/fate damage`）**，所有寶具與靈基皆提供清晰的生存合成與掉落獲取途徑；Mod ID 統一為 `fate_phantasms`（內建舊存檔無縫自動遷移），讓你在生存與創造模式都能盡情解放真名！
 
-### 三階「靈基／模擬靈基／神格」系統與統一技能輪盤
-- **10 個可合成綁定道具 ＋ 聖杯重置道具**：
+### 四階「靈基／黑化靈基／模擬靈基／神格」系統與統一技能輪盤
+- **11 個可合成綁定道具 ＋ 聖杯與聖杯黑泥**：
   - **【金框】從者靈基（7 個）**：伊什塔爾（巴比倫尼亞弓職）、吉爾伽美什（FSN/Zero 英雄王）、吉爾伽美什〔Prototype〕（《Fate/Prototype》舊閃）、迦爾納（Apocrypha/CCC 太陽英雄）、阿爾托莉雅（FSN 騎士王）、理查一世（《Fate/strange Fake》獅心王）、**衛宮士郎**（FSN 守護者）。
+  - **【暗金黑紅框】黑化靈基（1 個）**：**阿爾托莉雅〔Alter〕**（《Heaven's Feel》／FGO 漆黑暴君，可直接合成或對原版阿爾托莉雅使用**聖杯黑泥**轉化）。
   - **【銀藍框】模擬靈基（1 個）**：格雷（《事件簿》現世活人魔術師）。
   - **【彩框】神格／神靈權能（2 個）**：女神倫戈米尼亞德／獅子王（第六特異點現世神靈）、阿周那〔Alter〕（印度異聞帶最後之神）。
-  - **聖杯（`holy_grail`）**：右鍵使用可隨時無損解除並重置已綁定之靈基／神格。
+  - **聖杯（`holy_grail`）與聖杯黑泥（`grail_mud`）**：右鍵使用聖杯隨時無損重置靈基／神格；綁定原版阿爾托莉雅時右鍵使用聖杯黑泥可強制侵蝕轉化為**阿爾托莉雅〔Alter〕**並同步染黑《誓約勝利之劍》！
 - **原作精確體質與被動、跨角色不鎖寶具**：綁定即自動發放該角色原生寶具並獲得符合其精確世界線與職階的血量、護甲、韌性、速度與原作被動能力（隨時輸入 `/fate origin` 查閱），同時**所有寶具依然可自由跨角色合成與使用**。
 - **統一 3 鍵技能輪盤（`C` 切換／`Z` 施放／`R` 模式）與精簡 HUD**：透過左下角俐落 HUD 一站切換施放各角色專屬技能、低階寶具，以及背包持有乖離劍／王律之鍵時動態解鎖的王之寶庫與天之鎖。
 
-### 收錄英靈武裝、專屬技能與 12 大寶具總覽
+### 收錄英靈武裝、專屬技能與 13 大寶具總覽
 - **吉爾伽美什（英雄王）**：
   - **王律之鍵（Bab-ilu）＆ 乖離劍·Ea（天地乖離·開闢之星）**：開啟 3D 赤紅格柵寶庫拔出乖離劍，享有自由飛行、空間斷裂近戰斬擊，以及以全體積凝縮風壓擬態時空斷層與精細柔光絲線重製之對界寶具《Enuma Elish》。
   - **王之寶庫（`Z` 展開／發射、`R` 切規模）、萬象寶庫收納門（`Shift + R`）＆ 天之鎖（`Z`）**：多檔位液態黃金門扉齊射（含 1,600 門**萬寶全開**大招）、天之鎖束縛，以及 **107,892 格雙分區隨身萬象寶庫**（跨頁搜尋、一鍵分類存入與整理）。
@@ -137,6 +145,9 @@ Mod code entirely developed by antigravity
   - **風王結界（Invisible Air，技能輪盤）**：`R` 鍵開關菲涅爾琉璃半透明隱劍與高壓湛藍氣流（攻距 `+1.5`、攻速 `+15%`）；`Z` 鍵解放**風王鐵槌（Strike Air）** 轟出超音速暴風並反彈投射物；`Shift + Z` 發動空中可用之**風壓噴射突進**。
   - **魔力放出（Mana Burst，技能輪盤）**：`Z` 鍵炸開金白紅龍魔力衝擊並進入 9 秒全屬性強化與高頻金白電弧纏繞，期間持劍普攻（含揮空）皆會斬出高速飛行的 **3D 弧形魔力劍氣**！
   - **直感（Instinct，技能輪盤）**：`Z` 鍵開啟 2.0 秒預判架勢（FOV 微幅拉近＋眼部／劍旁金白十字星芒），期間受擊 **100% 免疫傷害**並觸發 **2 幀黑白閃光幀＋命中頓幀**：12 格內攻擊者瞬間閃現至側後方留下金白殘影並揮出 3D 金光反擊斬；超遠或無來源投射物則高速彈反！
+- **阿爾托莉雅〔Alter〕（漆黑暴君《Fate/stay night [Heaven's Feel]》）**：
+  - **誓約勝利之劍・摩根（Excalibur Morgan，等級 A++）**：精雕 3D 漆黑血紅四連環魔劍與黑泥血紅 3 連暴君近戰斬擊；右鍵解放完整 `41.40s`《HF II》劇場版演出，呈現劍尖黑紅衝天光柱、四層（**紅➔紫➔靛➔黑**）橫掃切割光束、半透明紫紅能量穹頂與貫天紫白光柱終幕！
+  - **卑王鐵槌（Vortigern，技能輪盤，需手持摩根聖劍）**：按 `Z` 進入 `0.35s` 霸體蓄力（免疫擊退＋向前踏步＋黑紅吸氣收束），隨即揮出 `15.5` 格超大鋸齒 3D 黑紅重斬波，觸發 **2 幀紅黑閃光幀＋頓幀**、直接斬碎路徑敵方投射物並於地面留下發紅冷卻的焦黑裂痕！
 - **阿周那〔Alter〕（神性阿周那《Fate/Grand Order》，等級 EX）**：
   - **裁定歸滅之回劍（Mahāpralaya）**：雙層幾何鏤空冷金長柄神劍與宇宙斷界普攻 3 連斬；解放真名（`18.45s`）飛入外太空以 164 格星海巨劍一刀斬斷地球、純白「歸滅之光」重置宇宙，並於世界切開**貫穿基岩層、直達 2,048 格的無盡大裂口**！
 - **迦爾納（施捨的英雄《Fate/Apocrypha》）**：
@@ -163,6 +174,8 @@ Mod code entirely developed by antigravity
 #### 靈基／模擬靈基／神格與聖杯工作台配方
 合成後**右鍵使用**即可綁定角色並領取原生寶具與原作被動；右鍵使用**聖杯**隨時重置：
 - **聖杯（`holy_grail`）**：`金塊 / 下界之星 / 金塊` ｜ `紫水晶方塊 / 不死圖騰 / 紫水晶方塊` ｜ `金塊 / 獄髓錠 / 金塊`
+- **聖杯黑泥（`grail_mud`）**：`哭泣的黑曜石 / 黑曜石 / 哭泣的黑曜石` ｜ `紅石方塊 / 下界之星 / 紅石方塊` ｜ `迴響碎片 / 哭泣的黑曜石 / 迴響碎片`
+- **從者靈基：阿爾托莉雅〔Alter〕**：`哭泣的黑曜石 / 下界之星 / 哭泣的黑曜石` ｜ `紅石方塊 / 獄髓劍 / 紅石方塊` ｜ `獄髓錠 / 金塊 / 獄髓錠`
 - **從者靈基：阿爾托莉雅**：`金塊 / 下界之星 / 金塊` ｜ `青金石方塊 / 鑽石劍 / 青金石方塊` ｜ `金塊 / 獄髓錠 / 金塊`
 - **從者靈基：吉爾伽美什**：`金塊 / 下界之星 / 金塊` ｜ `鑲金黑石 / 紅石方塊 / 鑲金黑石` ｜ `金塊 / 獄髓錠 / 金塊`
 - **從者靈基：吉爾伽美什〔Prototype〕**：`金塊 / 下界之星 / 金塊` ｜ `海磷晶體 / 海洋之心 / 海磷晶體` ｜ `金塊 / 海燈籠 / 金塊`
@@ -179,6 +192,7 @@ Mod code entirely developed by antigravity
    - 單人龍蛋版：`金塊 / 龍蛋 / 金塊` ｜ `下界之星 / 附魔金蘋果 / 下界之星` ｜ `獄髓方塊 / 烽火台 / 獄髓方塊`
    - 多人可再生版：上排替換為 `龍首 / 沉重核心 / 龍首`。
 2. **誓約勝利之劍（`excalibur`）**：`金塊 / 烽火台 / 金塊` ｜ `龍息 / 獄髓劍 / 龍息` ｜ `下界之星 / 海靈核心 / 下界之星`
+   - **誓約勝利之劍・摩根（`excalibur_morgan`）**：`哭泣的黑曜石 / 烽火台 / 哭泣的黑曜石` ｜ `龍息 / 獄髓劍 / 龍息` ｜ `下界之星 / 獄髓錠 / 下界之星`（亦可使用聖杯黑泥染黑原版聖劍）。
 3. **亞瑟王傳說的記載（`records_of_king_arthur` → 遙遠勝利之劍）**：原版寶箱 10% 機率開出，攜帶 ≥30 級經驗長按右鍵 2 秒解鎖。
 4. **魔術禮裝「亞德」／聖槍（`rhongomyniad`）**：擊殺**伏守者**機率掉落（基礎 25%，掠奪每級 +5%）或合成：`伏聆觸媒 / 凋零骷髏頭顱 / 伏聆觸媒` ｜ `鐵柵欄 / 烽火台 / 鐵柵欄` ｜ `獄髓錠 / 靈魂燈籠 / 獄髓錠`
 5. **獅子王聖槍（`lion_king_rhongomyniad`）**：`終界水晶 / 龍首 / 終界水晶` ｜ `烽火台 / 亞德 / 烽火台` ｜ `獄髓方塊 / 終界燭 / 獄髓方塊`
