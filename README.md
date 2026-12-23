@@ -6,6 +6,8 @@
 
 **Showcase Video**: https://www.youtube.com/@Jack01217/videos
 
+**Made with Antigravity** / **使用 Antigravity 製作**
+
 ---
 
 ## English
@@ -213,4 +215,4 @@ Mod code entirely developed by antigravity
 - **常用指令**：`/fate origin`（查看已綁定被動）、`/fate damage`（傷害面板）、`/gamerule noblePhantasmTerrainDestruction false`（關閉地形破壞）
 
 EA 模型原檔：https://sketchfab.com/3d-models/sword-of-rupture-enuma-elish-ea-551a02ec36b949cb93c2b6579f4d9016  
-模組代碼全部由 antigravity 開發
+Made with **Antigravity** / 模組代碼全部由 **Antigravity** 開發（使用 Antigravity 製作）
