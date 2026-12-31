@@ -13,23 +13,27 @@
 ## English
 
 ### About FatePhantasms
-**FatePhantasms** brings **12 playable Heroic Spirit Origins & Divinities**, **14 iconic Noble Phantasms**, **11 bespoke sculpted 3D Servant armor sets**, and a **Unified 3-Key Skill Wheel** from the *Fate* series into Minecraft with an anime-grade custom 3D GLSL VFX engine, multi-stage camera choreography, sculpted 3D forged weapon models, 18 custom natural aftermath terrain blocks, authentic audio, full **English / Traditional Chinese / Simplified Chinese** localization, and 100% **Vanilla & Iris Shader** compatibility.
+**FatePhantasms** brings **13 playable Heroic Spirit Origins & Divinities**, **16 iconic Noble Phantasms**, **12 bespoke sculpted 3D Servant armor sets**, and a **Unified 3-Key Skill Wheel** from the *Fate* series into Minecraft with an anime-grade custom 3D GLSL VFX engine, multi-stage camera choreography, sculpted 3D forged weapon models with dynamic PBR metallic luster, 18 custom natural aftermath terrain blocks, authentic audio, full **English / Traditional Chinese / Simplified Chinese** localization, and 100% **Vanilla & Iris Shader** compatibility.
 
 Whether you want full theatrical Noble Phantasm cutscenes or fast-paced **Free-Combat Mode (`Y` key)** where you stay completely mobile while freezing nearby foes, FatePhantasms lets you bind your favorite Heroic Spirit or Divinity for canonical stats, passives, and personal skills, craft and freely wield every legendary armament and 3D armor set across survival progression, and customize damage live via the **Damage Balance Config Panel (`Shift + Y` / `/fate damage`)**.
 
 ### Four-Tier Spirit Origin System, 3D Armor Sets & Unified Skill Wheel
-- **12 Craftable Spirit Origins / Alter Origin / Simulated Origin / Divinities + Holy Grail & Holy Grail Mud**:
+- **13 Craftable Spirit Origins / Alter Origin / Simulated Origin / Divinities + Holy Grail & Holy Grail Mud**:
   - **Gold Frame — Servant Spirit Origins (8)**: Ishtar (*Babylonia* Archer), Gilgamesh (*FSN/Zero* Archer), Gilgamesh [Prototype] (*Fate/Prototype* Archer), Karna (*Apocrypha/CCC* Lancer), Artoria Pendragon (*FSN* Saber), Richard I (*Fate/strange Fake* Saber), **Emiya Shirou** (*FSN* Archer), and **Senji Muramasa** (*FGO* Saber Pseudo-Servant).
   - **Dark-Gold / Crimson-Black Frame — Alter Spirit Origin (1)**: **Artoria Pendragon [Alter]** (*Heaven's Feel* / FGO blackened Saber tyrant — craft directly or corrupt original Artoria via **Holy Grail Mud**).
   - **Silver-Blue Frame — Simulated Spirit Origin (1)**: Gray (*Case Files* living human mage).
-  - **Prismatic Frame — Divinities (2)**: Goddess Rhongomyniad / Lion King (*Camelot* Living Divinity) and Arjuna [Alter] (*Indian Lostbelt* Berserker Divinity).
+  - **Prismatic Frame — Divinities & Special Awakened Origins (3)**: **Paladin Mash Kyrielight** (*Ordeal Call IV* Awakened Shielder / Paladin), Goddess Rhongomyniad / Lion King (*Camelot* Living Divinity), and Arjuna [Alter] (*Indian Lostbelt* Berserker Divinity).
   - **Holy Grail (`holy_grail`) & Holy Grail Mud (`grail_mud`)**: Right-Click Holy Grail anytime to cleanly reset your bound Origin; Right-Click Holy Grail Mud while bound to original Artoria to forcibly corrupt her into **Artoria [Alter]** and blacken *Excalibur* into *Excalibur Morgan*!
   - *(Note: The legacy `Rin's Pendant` item has been removed; all Archer EMIYA abilities are now unlocked directly via **Spirit Origin: Emiya Shirou**.)*
-- **11 Bespoke High-Resolution Sculpted 3D Servant Armor Sets (44 Items)**: Every playable character (alongside Karna's *Kavacha and Kundala*) has a dedicated 4-piece sculpted 3D armor set with `512×512` PBR diffuse + independent emissive glow (Lion King sacred white plate & crown, Arjuna [Alter] Ascended Stage 3 cyan horns & monumental V-swept golden god-wings with glowing turquoise spheres, Gilgamesh golden plate, Artoria [Alter] obsidian armor & V-visor, Artoria silver cuirass & knight dress, Ishtar golden tiara & divine regalia, Gilgamesh [Prototype] light gold armor, Richard I modern knight jacket, EMIYA crimson Holy Shroud coat, Senji Muramasa asymmetric flame-sleeve haori, and Gray toggleable hooded cloak). All sets are freely craftable and trigger enhanced **Spirit Origin Resonance** when worn with their matching bound Origin!
+- **12 Bespoke High-Resolution Sculpted 3D Servant Armor Sets (48 Items)**: Every playable character (alongside Karna's *Kavacha and Kundala*) has a dedicated 4-piece sculpted 3D armor set with `512×512` PBR diffuse + independent emissive glow (Paladin Mash silver cuirass & split white/indigo coat-tail, Lion King sacred white plate & crown, Arjuna [Alter] Ascended Stage 3 cyan horns & monumental V-swept golden god-wings with glowing turquoise spheres, Gilgamesh radiant 24K golden plate, Artoria [Alter] obsidian armor & V-visor, Artoria silver cuirass & knight dress, Ishtar golden tiara & divine regalia, Gilgamesh [Prototype] canonical light gold mantle & burgundy attire, Richard I modern knight jacket, EMIYA crimson Holy Shroud coat, Senji Muramasa asymmetric flame-sleeve haori, and Gray toggleable hooded cloak). All sets are freely craftable and trigger enhanced **Spirit Origin Resonance** when worn with their matching bound Origin!
 - **Canonical Stats, Passives & Zero Lockout**: Binding grants your character's signature Noble Phantasm(s) and unlocks lore-accurate Max HP, Armor, Toughness, speed, and combat passives (`/fate origin` or `/fate passive` to inspect anytime) — while **every Noble Phantasm remains freely craftable and usable regardless of bound Origin**!
-- **Unified 3-Key Skill Wheel (`C` Cycle / `Z` Cast / `R` Mode) & Compact HUD**: Cleanly switch and cast personal skills, sub-Noble Phantasms, flying mounts, and dynamic *Gate of Babylon* / *Enkidu* (automatically unlocked while carrying *Ea* or *Key of the King's Law*) from one sleek bottom-left HUD.
+- **Unified 3-Key Skill Wheel (`C` Cycle / `Z` Cast / `R` Mode) & Compact HUD**: Cleanly switch and cast personal skills, Dual Noble Phantasms, sub-Noble Phantasms, flying mounts, and dynamic *Gate of Babylon* / *Enkidu* (automatically unlocked while carrying *Ea* or *Key of the King's Law*) from one sleek bottom-left HUD.
 
-### Featured Heroic Spirits, Personal Skills & 14 Noble Phantasms
+### Featured Heroic Spirits, Personal Skills & 16 Noble Phantasms
+- **Paladin Mash Kyrielight — Awakened Shielder (*Fate/Grand Order: Ordeal Call IV*)**:
+  - **Silver Round Table Paladin Shield (`paladin_shield`)**: Sculpted 3D white-silver & gold cruciform greatshield (Main Hand or Offhand) with heavy melee **Shield Bash**, high-mitigation directional blocking & projectile deflection with blue-gold sacred counter-ripples, and a live **Human Order Charge (`0%–100%`)** HUD gauge.
+  - **NP1 — *Lord Chaldeas — Shield of Human Order Building Hope* (Skill Wheel `Z`)**: Expands the shield's 4 corners mechanically, ignites 12 3D celestial star orbs & 3 counter-rotating glowing astrolabe circles, and deploys a persistent **18-second 3D translucent hexagonal Absolute Sanctuary Dome** granting invulnerability against all mod Noble Phantasms, healing, debuff cleansing, and reactive hexagonal projectile deflection — instantly filling **Human Order Charge to `100%`**!
+  - **NP2 — *Rayproof Kyrielight — Sword of Human Order Proving Hope* (Skill Wheel `Z` at `100%` Charge / Anytime in Creative)**: Seamlessly auto-transforms the shield through golden eruption, `▲` chevron fold, skyward twin-rail extension, and a sweeping crescent arc into the sculpted **8-submesh 3D Rayproof Cannon** with flaring golden rear recoil radiator petals! Unleashes a true **3D crosshair-aimed ("point-and-shoot")** EX-rank supersonic railgun beam, full-screen cosmic galactic nebula black hole singularity, stark B&W Impact Frame, 4-point celestial cross starburst, and massive canyon & supernova crater destruction!
 - **Senji Muramasa — Forger of Blades (*Fate/Grand Order*)**:
   - **Tsumukari Muramasa (Rank A+)**: Wield the sculpted 3D white-hot incandescent tamahagane Odachi with 3-tier core/heat-halo/scarlet-flame glow and melee burst arcs. Unleash its full `31.20s` Reality Marble liberation to summon a blazing sword graveyard, condense swirling forge flames into the blade (dissolving absorbed ground swords), and execute a 4-beat finale: **Giant Flame Sword-Qi Wave → Spatial Cleave Cut-Lines → Pulsing Jagged Lava Fissure & 2-Tick B&W Impact Frame → Vertical Sky-Piercing Karmic Hellfire Wall** carving a massive canyon!
 - **Gilgamesh — King of Heroes**:
@@ -88,6 +92,7 @@ Craft any binding item on a Crafting Table and **Right-Click** to bind (grants s
 - **Spirit Origin: Ishtar**: `Gold Block / Nether Star / Gold Block` | `Amethyst Block / End Crystal / Amethyst Block` | `Gold Block / Gilded Blackstone / Gold Block`
 - **Spirit Origin: Richard I**: `Gold Block / Nether Star / Gold Block` | `Book / Golden Sword / Book` | `Gold Block / Feather / Gold Block`
 - **Simulated Spirit Origin: Gray**: `Iron Block / Nether Star / Iron Block` | `Quartz Block / Sculk Catalyst / Quartz Block` | `Iron Block / Soul Lantern / Iron Block`
+- **Special Spirit Origin: Paladin Mash Kyrielight**: `Nether Star / Amethyst Block / Nether Star` | `Gold Block / Beacon / Gold Block` | `Iron Block / Shield / Iron Block`
 - **Divinity: Goddess Rhongomyniad (Lion King)**: `Nether Star / End Crystal / Nether Star` | `Netherite Block / Beacon / Netherite Block` | `Dragon's Breath / End Crystal / Dragon's Breath`
 - **Divinity: Arjuna [Alter]**: `Nether Star / End Crystal / Nether Star` | `Netherite Block / Lodestone / Netherite Block` | `Amethyst Block / Beacon / Amethyst Block`
 
@@ -105,7 +110,8 @@ Craft any binding item on a Crafting Table and **Right-Click** to bind (grants s
 8. **Sword of the End: Enki (`enki_sword`)**: `Heart of the Sea / Nether Star / Heart of the Sea` | `Gold Block / Trident / Gold Block` | `Netherite Block / Conduit / Netherite Block`
 9. **Kavacha and Kundala / Vasavi Shakti (`kavacha_and_kundala`)**: `Gold Block / Nether Star / Gold Block` | `Blaze Rod / Netherite Chestplate / Blaze Rod` | `Gold Block / Magma Block / Gold Block`
 10. **Mahāpralaya (`maha_pralaya`)**: `End Crystal / Nether Star / End Crystal` | `Amethyst Block / Netherite Sword / Amethyst Block` | `Gold Block / Lodestone / Gold Block`
-11. **11 Bespoke 3D Servant Armor Sets**: All 44 armor pieces include dedicated survival crafting recipes automatically unlocked in the Recipe Book (or browse via JEI).
+11. **Silver Round Table Paladin Shield (`paladin_shield` → *Lord Chaldeas* & *Rayproof Kyrielight*)**: `Iron Block / Gold Block / Iron Block` | `Netherite Ingot / Nether Star / Shield` | `Amethyst Shard / Iron Block / Amethyst Shard`
+12. **12 Bespoke 3D Servant Armor Sets**: All 48 armor pieces include dedicated survival crafting recipes automatically unlocked in the Recipe Book (or browse via JEI).
 
 ---
 
@@ -113,7 +119,7 @@ Craft any binding item on a Crafting Table and **Right-Click** to bind (grants s
 > Replaced all legacy per-skill hotkeys (`N`, `B`, `U`, `K`) with the **Unified 3-Key Skill Wheel (`C` / `Z` / `R`)** + 3 global controls (`H` / `Y` / `Backspace`):
 
 - **`C`** / **`Shift + C`**: Cycle Unified Skill Wheel forward / backward
-- **`Z`** / **`Shift + Z`**: Cast selected skill (*Gate of Babylon*: 1st press Open, 2nd press Fire; *Enkidu*; *Melammu Dingir*; *Ea: Rupture Gale*; *Vimana* summon & mounted Ancient Nuclear Bomb; *Brahmastra Kundala* ground / `Shift + Z` aerial throw; *EMIYA* skills & *UBW* Sword Barrage; *Artoria* **Wind Jet Dash** on `Shift + Z`; *Artoria [Alter]* *Vortigern*, *Dark Rupture* & *Mana Jet / Plunge Cleave*)
+- **`Z`** / **`Shift + Z`**: Cast selected skill (*Paladin Mash* Dual Noble Phantasms *Lord Chaldeas* & *Rayproof Kyrielight*; *Gate of Babylon*: 1st press Open, 2nd press Fire; *Enkidu*; *Melammu Dingir*; *Ea: Rupture Gale*; *Vimana* summon & mounted Ancient Nuclear Bomb; *Brahmastra Kundala* ground / `Shift + Z` aerial throw; *EMIYA* skills & *UBW* Sword Barrage; *Artoria* **Wind Jet Dash** on `Shift + Z`; *Artoria [Alter]* *Vortigern*, *Dark Rupture* & *Mana Jet / Plunge Cleave*)
 - **`R`** / **`Shift + R`**: Skill Mode / Secondary Action (*Gate of Babylon* 4-tier cycle & **`Shift + R`** *Sovereign Vault* — works anytime once unlocked; *Vimana* 3-speed flight cycle; *Invisible Air* toggle; *EMIYA* Overedge/Projection Replication, Full Chant *Rho Aias*, Collapse *UBW*). Automatically suppresses Iris shader reload `R` conflicts while active!
 - **`H`** / **`Shift + H`**: Weapon Form Switch (Recall Ea / Add Cube ↔ Scythe / Kanshou Overedge / Karna Armor ↔ Spear & Vasavi Shakti liberation when worn) / Toggle *Excalibur of Forever Distant Victory*
 - **`Y`** / **`Shift + Y`**: Toggle Cinematic Mode ↔ Free-Combat Mode / Open **Damage Balance Config Panel** (or `/fate damage`)
@@ -136,23 +142,27 @@ Made with **Antigravity**.
 **使用 Antigravity 製作**
 
 ### 關於本模組（FatePhantasms）
-**FatePhantasms** 是一款將《Fate》系列 **12 位英靈靈基／黑化靈基／神格**、**14 大經典寶具**、**11 套專屬精雕 3D 裝備套裝**與**統一 3 鍵技能輪盤**以**動畫電影級 3D 特效**重現於 Minecraft 的動作／寶具模組。內建自訂 1.21.1 GLSL 流動電漿與溶解著色器、HDR 選擇性泛光、橫向變形光斑、黑白衝擊幀、命中頓幀、18 種原版融合級自然破壞地貌方塊與多段運鏡，**完整支援英文／繁體中文／簡體中文三語**並**100% 相容原版渲染與 Iris 光影**。
+**FatePhantasms** 是一款將《Fate》系列 **13 位英靈靈基／黑化靈基／特殊覺醒靈基／神格**、**16 大經典寶具**、**12 套專屬精雕 3D 裝備套裝**與**統一 3 鍵技能輪盤**以**動畫電影級 3D 特效**重現於 Minecraft 的動作／寶具模組。內建自訂 1.21.1 GLSL 流動電漿與溶解著色器、HDR 選擇性泛光、橫向變形光斑、黑白衝擊幀、命中頓幀、全系列武器動態 PBR 金屬光澤、18 種原版融合級自然破壞地貌方塊與多段運鏡，**完整支援英文／繁體中文／簡體中文三語**並**100% 相容原版渲染與 Iris 光影**。
 
 本模組支援隨時切換**電影過場動畫模式**與**自由戰鬥模式（`Y` 鍵，雙模式皆全程暫停周圍生物與投射物）**，內建遊戲內**傷害平衡調節面板（`Shift + Y` 或 `/fate damage`）**，所有寶具、靈基與 3D 裝備皆提供清晰的生存合成與掉落獲取途徑；Mod ID 統一為 `fate_phantasms`（內建舊存檔無縫自動遷移），讓你在生存與創造模式都能盡情解放真名！
 
 ### 四階「靈基／黑化靈基／模擬靈基／神格」系統、專屬 3D 裝備與統一技能輪盤
-- **12 個可合成綁定道具 ＋ 聖杯與聖杯黑泥**：
+- **13 個可合成綁定道具 ＋ 聖杯與聖杯黑泥**：
   - **【金框】從者靈基（8 個）**：伊什塔爾（巴比倫尼亞弓職）、吉爾伽美什（FSN/Zero 英雄王）、吉爾伽美什〔Prototype〕（《Fate/Prototype》舊閃）、迦爾納（Apocrypha/CCC 太陽英雄）、阿爾托莉雅（FSN 騎士王）、理查一世（《Fate/strange Fake》獅心王）、**衛宮士郎**（FSN 守護者）、**千子村正**（FGO 擬似從者劍職）。
   - **【暗金黑紅框】黑化靈基（1 個）**：**阿爾托莉雅〔Alter〕**（《Heaven's Feel》／FGO 漆黑暴君，可直接合成或對原版阿爾托莉雅使用**聖杯黑泥**轉化）。
   - **【銀藍框】模擬靈基（1 個）**：格雷（《事件簿》現世活人魔術師）。
-  - **【彩框】神格／神靈權能（2 個）**：女神倫戈米尼亞德／獅子王（第六特異點現世神靈）、阿周那〔Alter〕（印度異聞帶最後之神）。
+  - **【彩框】神格／特殊覺醒靈基（3 個）**：**聖騎士瑪修〔Paladin〕**（《FGO》奏章Ⅳ覺醒 Shielder 聖騎士）、女神倫戈米尼亞德／獅子王（第六特異點現世神靈）、阿周那〔Alter〕（印度異聞帶最後之神）。
   - **聖杯（`holy_grail`）與聖杯黑泥（`grail_mud`）**：右鍵使用聖杯隨時無損重置靈基／神格；綁定原版阿爾托莉雅時右鍵使用聖杯黑泥可強制侵蝕轉化為**阿爾托莉雅〔Alter〕**並同步染黑《誓約勝利之劍》！
   - *（註：舊版「凜的吊墜」已正式移除，衛宮士郎所有能力皆改由綁定「從者靈基：衛宮士郎」直接啟用。）*
-- **11 套角色專屬高解析 3D 裝備套裝（44 件套）**：除迦爾納自帶黃金甲冑寶具外，全 11 位從者／神靈皆配有獨立 3D 建模、512×512 PBR 寫實貼圖與獨立發光層的 4 件套裝備（獅子王純白聖槍戰甲、阿周那〔Alter〕第三靈基蒼青神角與巨型 V 字古金雙神翼＋青藍神球、吉爾伽美什黃金甲冑、阿爾托莉雅〔Alter〕漆黑重鎧與纖薄 V 字紅紋面罩、阿爾托莉雅白銀胸甲與藍白戰裙、伊什塔爾黃金頭冠與神靈戰衣、吉爾伽美什〔Prototype〕輕量黃金戰甲、理查一世獅心王騎士夾克、衛宮紅色聖骸布長外套、千子村正不對稱赤炎袖與白靛羽織、格雷可開合兜帽守墓人斗篷）；全部可自由合成穿戴，搭配對應靈基更會觸發專屬**靈基共鳴加成**！
+- **12 套角色專屬高解析 3D 裝備套裝（48 件套）**：除迦爾納自帶黃金甲冑寶具外，全 12 位從者／神靈皆配有獨立 3D 建模、512×512 PBR 寫實貼圖與獨立發光層的 4 件套裝備（聖騎士瑪修白銀戰甲與純白藍紫開岔長下擺、獅子王純白聖槍戰甲、阿周那〔Alter〕第三靈基蒼青神角與巨型 V 字古金雙神翼＋青藍神球、吉爾伽美什 24K 耀眼黃金甲冑、阿爾托莉雅〔Alter〕漆黑重鎧與纖薄 V 字紅紋面罩、阿爾托莉雅白銀胸甲與藍白戰裙、伊什塔爾黃金頭冠與神靈戰衣、吉爾伽美什〔Prototype〕原作古金披肩戰甲、理查一世獅心王騎士夾克、衛宮紅色聖骸布長外套、千子村正不對稱赤炎袖與白靛羽織、格雷可開合兜帽守墓人斗篷）；全部可自由合成穿戴，搭配對應靈基更會觸發專屬**靈基共鳴加成**！
 - **原作精確體質與被動、跨角色不鎖寶具**：綁定即自動發放該角色原生寶具並獲得符合其精確世界線與職階的血量、護甲、韌性、速度與原作被動能力（隨時輸入 `/fate origin` 或 `/fate passive` 查閱），同時**所有寶具依然可自由跨角色合成與使用**。
-- **統一 3 鍵技能輪盤（`C` 切換／`Z` 施放／`R` 模式）與精簡 HUD**：透過左下角俐落 HUD 一站切換施放各角色專屬技能、坐騎、低階寶具，以及背包持有乖離劍／王律之鍵時動態解鎖的王之寶庫與天之鎖。
+- **統一 3 鍵技能輪盤（`C` 切換／`Z` 施放／`R` 模式）與精簡 HUD**：透過左下角俐落 HUD 一站切換施放各角色專屬技能、雙寶具、坐騎、低階寶具，以及背包持有乖離劍／王律之鍵時動態解鎖的王之寶庫與天之鎖。
 
-### 收錄英靈武裝、專屬技能與 14 大寶具總覽
+### 收錄英靈武裝、專屬技能與 16 大寶具總覽
+- **聖騎士瑪修〔Paladin〕（奏章Ⅳ覺醒 Shielder《Fate/Grand Order》）**：
+  - **白銀圓桌聖盾（`paladin_shield`）**：高精度 3D 白銀鑲金十字圓桌巨盾（主／副手皆可裝備），支援左鍵近戰重擊盾擊、長按右鍵高減傷格擋與投射物反彈（附藍金聖光反震波），並即時累積左下角**人理充能（`0%–100%`）**。
+  - **第一寶具《構築希望的人理之盾（Lord Chaldeas）》（技能輪盤 `Z`）**：盾牌四角機械展開、12 顆 3D 星象光球與 3 層雙向反轉發光星盤法陣層層綻放，展開持續 **18 秒的 3D 半透明六角絕對守護結界**（扛住本模組所有寶具、免擊退、回血、清除負面與六角防禦漣漪），演出結束**瞬間將人理充能補滿至 `100%`**！
+  - **第二寶具《印證希望的人理之劍（Rayproof Kyrielight／人理砲）》（技能輪盤 `Z`，生存 `100%` 充能解鎖／創造免充能）**：舉盾自動展開多段連貫機械變形（金焰與紫白十字 ➔ 雙翼下折 `▲` ➔ 長砲衝天 ➔ 新月揮斬架肩鎖定），化身 **8 子網格精雕 3D 人理測定砲**並於開砲張開古金後置散熱花瓣！支援真正 **3D 準星指哪打哪**，轟出貫天 EX 級超音速電漿光砲、滿版宇宙星雲黑洞奇點、高反差黑白閃光幀、四端針芒星爆與超大規模峽谷巨坑破壞！
 - **千子村正（鍛劍翁《Fate/Grand Order》）**：
   - **無元劍製・都牟刈村正（等級 A+）**：手持純白／冷銀白熱玉鋼精雕 3D 日式大太刀（三層發光：純白核心 ➔ 金白亮橘高溫過渡 ➔ 蓄力與揮斬爆發赤紅外焰與飛濺火星）；右鍵解放完整 `31.20s` 劍塚固有結界，聚攏漫天烈焰於掌心鍛成神刀並消散被吸收的地劍，接上 4 拍對點終幕：**巨型赤金火焰劍氣 ➔ 空間斬裂切線 ➔ 蓄壓脈動鋸齒熔岩地裂與 2 幀黑白閃光幀 ➔ 垂直貫天業火牆與黑岩剪影**，全白散開劈出百格裂谷！
 - **吉爾伽美什（英雄王）**：
@@ -210,6 +220,7 @@ Made with **Antigravity**.
 - **從者靈基：伊什塔爾**：`金塊 / 下界之星 / 金塊` ｜ `紫水晶方塊 / 終界水晶 / 紫水晶方塊` ｜ `金塊 / 鑲金黑石 / 金塊`
 - **從者靈基：理查一世**：`金塊 / 下界之星 / 金塊` ｜ `書 / 金劍 / 書` ｜ `金塊 / 羽毛 / 金塊`
 - **模擬靈基：格雷**：`鐵塊 / 下界之星 / 鐵塊` ｜ `石英方塊 / 伏聆觸媒 / 石英方塊` ｜ `鐵塊 / 靈魂燈籠 / 鐵塊`
+- **特殊靈基：聖騎士瑪修**：`下界之星 / 紫水晶方塊 / 下界之星` ｜ `金塊 / 烽火台 / 金塊` ｜ `鐵塊 / 盾牌 / 鐵塊`
 - **神格：女神倫戈米尼亞德／獅子王**：`下界之星 / 終界水晶 / 下界之星` ｜ `獄髓方塊 / 烽火台 / 獄髓方塊` ｜ `龍息 / 終界水晶 / 龍息`
 - **神格：阿周那〔Alter〕**：`下界之星 / 終界水晶 / 下界之星` ｜ `獄髓方塊 / 磁石 / 獄髓方塊` ｜ `紫水晶方塊 / 烽火台 / 紫水晶方塊`
 
@@ -227,7 +238,8 @@ Made with **Antigravity**.
 8. **終末劍·Enki（`enki_sword`）**：`海洋之心 / 下界之星 / 海洋之心` ｜ `金塊 / 三叉戟 / 金塊` ｜ `獄髓方塊 / 海靈核心 / 獄髓方塊`
 9. **日輪啊，化作甲冑／順從死亡（`kavacha_and_kundala`）**：`金塊 / 下界之星 / 金塊` ｜ `烈焰桿 / 獄髓胸甲 / 烈焰桿` ｜ `金塊 / 岩漿塊 / 金塊`
 10. **裁定歸滅之回劍（`maha_pralaya`）**：`終界水晶 / 下界之星 / 終界水晶` ｜ `紫水晶方塊 / 獄髓劍 / 紫水晶方塊` ｜ `金塊 / 磁石 / 金塊`
-11. **11 套角色專屬 3D 裝備**：全 44 件裝備皆內建生存合成表並於配方書自動解鎖（亦可透過 JEI 查詢）。
+11. **白銀圓桌聖盾（`paladin_shield` →《構築希望的人理之盾》＆《印證希望的人理之劍》）**：`鐵塊 / 金塊 / 鐵塊` ｜ `獄髓錠 / 下界之星 / 盾牌` ｜ `紫水晶碎片 / 鐵塊 / 紫水晶碎片`
+12. **12 套角色專屬 3D 裝備**：全 48 件裝備皆內建生存合成表並於配方書自動解鎖（亦可透過 JEI 查詢）。
 
 ---
 
@@ -235,7 +247,7 @@ Made with **Antigravity**.
 > 已移除舊版各技能獨立按鍵（`N`、`B`、`U`、`K`），全面收斂為**統一 3 鍵技能輪盤（`C` / `Z` / `R`）** ＋ 3 個全域系統鍵（`H` / `Y` / `Backspace`）：
 
 - **`C`** ／ **`Shift + C`**：統一技能輪盤正向 ／ 反向切換技能
-- **`Z`** ／ **`Shift + Z`**：施放選中技能（王之寶庫首次展開・二次發射、天之鎖、王之號砲、乖離劍風壓解放、維摩那召喚＆騎乘投擲古代核彈、迦爾納《梵天啊，詛咒吾身》地面／`Shift + Z` 高空投擲、衛宮全技能與領域內萬劍齊射、阿爾托莉雅 `Shift + Z` 風壓噴射突進、黑呆卑王鐵槌／漆黑地裂／魔力噴射突進與重墜斬）
+- **`Z`** ／ **`Shift + Z`**：施放選中技能（聖騎士瑪修雙寶具《人理之盾》＆《人理砲》、王之寶庫首次展開・二次發射、天之鎖、王之號砲、乖離劍風壓解放、維摩那召喚＆騎乘投擲古代核彈、迦爾納《梵天啊，詛咒吾身》地面／`Shift + Z` 高空投擲、衛宮全技能與領域內萬劍齊射、阿爾托莉雅 `Shift + Z` 風壓噴射突進、黑呆卑王鐵槌／漆黑地裂／魔力噴射突進與重墜斬）
 - **`R`** ／ **`Shift + R`**：技能模式與副功能（王財 4 檔切規模、`Shift + R` 萬象寶庫門〔解鎖後隨時可用〕、維摩那三段航速切換、風王結界開關、衛宮 Overedge／投影複製／完整詠唱／解除結界；自動攔截避免誤觸 Iris `R` 重載光影）
 - **`H`** ／ **`Shift + H`**：寶具形態切換（收回乖離劍／亞德方塊↔鐮刀／干將莫邪 Overedge／迦爾納甲冑↔神槍與穿戴時解放神槍） ／ 開關「永久遙遠的勝利之劍」
 - **`Y`** ／ **`Shift + Y`**：切換過場動畫 ↔ 自由戰鬥模式 ／ 開啟**傷害調節面板**（或輸入 `/fate damage`）
